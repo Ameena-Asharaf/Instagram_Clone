@@ -1,0 +1,25 @@
+info:
+  name: Signup
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{Instagram_Api}}/api/users/signup"
+  body:
+    type: json
+    data: |-
+      {
+        "username": "ameena_test",
+        "password": "Password123!",
+        "fullName": "Ameena Asharaf",
+        "MobileorEmail": "ameen@example.com",
+        "dob": "2002-08-15"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

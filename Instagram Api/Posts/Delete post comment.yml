@@ -1,0 +1,24 @@
+info:
+  name: Delete post comment
+  type: http
+  seq: 12
+
+http:
+  method: DELETE
+  url: "{{Instagram_Api}}/api/comments/delete"
+  body:
+    type: json
+    data: |-
+      {
+        "userId": 1,
+        "postId": 5,
+        "commentId": 11,
+        "action": "delete"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

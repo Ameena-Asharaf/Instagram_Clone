@@ -1,0 +1,25 @@
+info:
+  name: like posts
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{Instagram_Api}}/api/likes/action"
+  body:
+    type: json
+    data: |+
+      {
+        "userId": 3,
+        "postId": 5,
+        "ActionType":"Like"
+      }
+
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

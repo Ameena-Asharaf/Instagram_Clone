@@ -1,0 +1,30 @@
+info:
+  name: Create Posts
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{Instagram_Api}}/api/posts/create"
+  body:
+    type: json
+    data: "{
+
+      \  \"userId\": 1,
+
+      \  \"caption\": \"My very first post api! 📸\",
+
+      \  \"hideLikes\": false,
+
+      \  \"allowComments\": true
+
+      }
+
+      \ "
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

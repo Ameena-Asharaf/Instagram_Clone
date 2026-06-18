@@ -1,0 +1,4 @@
+name: Local
+variables:
+  - name: Instagram_Api
+    value: http://localhost:5294

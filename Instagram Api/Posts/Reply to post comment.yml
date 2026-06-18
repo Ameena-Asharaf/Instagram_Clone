@@ -1,0 +1,25 @@
+info:
+  name: Reply to post comment
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: "{{Instagram_Api}}/api/comments/action"
+  body:
+    type: json
+    data: |-
+      {
+        "userId": 4,
+        "postId": 8,
+        "commentText": "I agree with you completely!",
+        "parentCommentId": 14, 
+        "action": "add"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

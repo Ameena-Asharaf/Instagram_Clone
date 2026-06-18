@@ -1,0 +1,129 @@
+@Instagram_Api = http://localhost:5294
+
+GET {{Instagram_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+
+
+### 2. Test User Signup using an Email Address
+POST {{Instagram_Api}}/api/users/signup
+Content-Type: application/json
+
+{
+  "username": "asl ",
+  "mobileOrEmail": "asl.asharaf@example.com",
+  "password": "SecurePassword123!",
+  "fullName": "Aslah",
+  "dob": "2002-08-14T00:00:00Z"
+}
+### 4. Test User Login (Valid Credentials)
+POST {{Instagram_Api}}/api/users/login
+Content-Type: application/json
+
+{
+  "usernameOrEmail": "ameena_ai",
+  "password": "SecurePassword123!"
+}
+
+### 6. Test User Logout
+POST {{Instagram_Api}}/api/users/logout
+Content-Type: application/json
+
+{
+  "userId": 3
+}
+
+### 1. Create a Fresh Instagram Post
+POST {{Instagram_Api}}/api/posts/create
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "caption": "youyp ",
+  "hideLikes": false,
+  "allowComments": true
+}
+###
+PUT {{Instagram_Api}}/api/posts/update
+Content-Type: application/json
+
+{
+"userId": 1,
+"postId": 6,
+"caption": "hhelo ameena",
+"hideLikes": true,
+"allowComments": false
+}
+###
+PUT {{Instagram_Api}}/api/posts/unarchive
+Content-Type: application/json
+
+{
+"userId":"1",
+"postId":"7"
+}
+###
+DELETE {{Instagram_Api}}/api/Posts/delete
+Content-Type: application/json
+
+{
+  "userid": "1",
+  "postid": 7
+}
+###
+### 6. Fetch the Public Instagram Feed Layout
+GET {{Instagram_Api}}/api/posts/feed
+Content-Type: application/json
+
+### 1. Send LIKE Action (Turns heart RED ❤️)
+POST {{Instagram_Api}}/api/likes/action
+Content-Type: application/json
+
+{
+  "postId":8 ,
+  "userId": 1,
+  "actionType": "UNLIKE"
+}
+
+###
+POST {{Instagram_Api}}/api/Comments/action
+Content-Type: application/json
+
+{
+  "userid": "1",
+  "postid": "5",
+  "commentText": "wow",
+  "action": "add"
+}
+###
+    PUT {{Instagram_Api}}/api/Profile/update
+Content-Type: application/json
+
+
+{
+  "userId": 1,
+  "bio": "Just updated my bio text without losing my name data! 🚀"
+}
+###
+POST {{Instagram_Api}}/api/profileRequests/action
+Content-Type: application/json
+
+{
+  "actorId": 5,
+  "targetId": 3,
+  "actionType": "accept"
+}
+
+###
+POST {{Instagram_Api}}/api/profileRequests/action
+Content-Type: application/json
+
+{
+  "actorId": 5,
+  "targetId": 1,
+  "actionType": "reject"
+} 
+
+###
+GET {{Instagram_Api}}/api/profilerequests/3/following
+Content-Type: application/json

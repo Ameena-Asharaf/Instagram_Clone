@@ -1,0 +1,25 @@
+info:
+  name: "post comment updation "
+  type: http
+  seq: 11
+
+http:
+  method: PUT
+  url: "{{Instagram_Api}}/api/comments/action"
+  body:
+    type: json
+    data: |-
+      {
+        "userId": 3,
+        "postId": 8,
+        "commentId":14,
+        "commentText":"super! 🚀",
+        "action": "update"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

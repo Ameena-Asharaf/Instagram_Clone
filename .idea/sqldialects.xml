@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_auth_login.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_auth_logout.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_auth_signup_.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_auth_toggle_status.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_get_follow.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_post_action.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_post_comment_action.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_post_comment_control_action.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_post_get_feed.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_post_like_action.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_post_like_control_action.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_profile_action.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/store procedure/proc_profile_requset_action.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/tables/tbl_attachments.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/tables/tbl_comments.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/tables/tbl_follows.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/tables/tbl_likes.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/tables/tbl_posts.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/instagram_db/tables/tbl_users.sql" dialect="TSQL" />
+  </component>
+</project>

@@ -1,0 +1,22 @@
+info:
+  name: Unarchive Posts
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{Instagram_Api}}/api/posts/unarchive"
+  body:
+    type: json
+    data: |-
+      {
+        "userId": 1,
+        "postId": 8
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

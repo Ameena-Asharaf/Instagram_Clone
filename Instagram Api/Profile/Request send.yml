@@ -1,0 +1,23 @@
+info:
+  name: Request send
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{Instagram_Api}}/api/profileRequests/action"
+  body:
+    type: json
+    data: |-
+      {
+      "actorId": 5,
+        "targetId": 1,
+        "actionType": "send"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

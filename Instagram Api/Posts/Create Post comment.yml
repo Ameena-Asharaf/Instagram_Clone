@@ -1,0 +1,24 @@
+info:
+  name: Create Post comment
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: "{{Instagram_Api}}/api/comments/action"
+  body:
+    type: json
+    data: |-
+      {
+        "userId": 3,
+        "postId": 8,
+        "commentText": "Wow, this full-stack architecture is amazing! 🚀",
+        "action": "add"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

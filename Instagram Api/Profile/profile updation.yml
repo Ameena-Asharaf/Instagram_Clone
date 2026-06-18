@@ -1,0 +1,22 @@
+info:
+  name: profile updation
+  type: http
+  seq: 1
+
+http:
+  method: PUT
+  url: "{{Instagram_Api}}/api/Profile/update"
+  body:
+    type: json
+    data: |-
+      { 
+      "userId": 1,
+        "bio": "Just updated my bio text without losing my name data! 🚀"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

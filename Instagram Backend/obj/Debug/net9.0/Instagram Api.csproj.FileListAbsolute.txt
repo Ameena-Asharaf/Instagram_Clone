@@ -1,0 +1,82 @@
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\appsettings.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Instagram Api.staticwebassets.endpoints.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Instagram Api.exe
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Instagram Api.deps.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Instagram Api.runtimeconfig.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Instagram Api.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Instagram Api.pdb
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.csproj.AssemblyReference.cache
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.AssemblyInfoInputs.cache
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.AssemblyInfo.cs
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.csproj.CoreCompileInputs.cache
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\scopedcss\bundle\Instagram Api.styles.css
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagra.FDD473CF.Up2Date
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\refint\Instagram Api.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.pdb
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\Instagram Api.genruntimeconfig.cache
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\obj\Debug\net9.0\ref\Instagram Api.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ameena Asharaf\Desktop\InstagramProject\InstagramBackend\Instagram Api\Instagram Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll

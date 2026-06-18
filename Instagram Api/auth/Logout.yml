@@ -1,0 +1,21 @@
+info:
+  name: Logout
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{Instagram_Api}}/api/users/logout"
+  body:
+    type: json
+    data: |-
+      {
+        "UserId": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

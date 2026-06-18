@@ -1,0 +1,25 @@
+info:
+  name: "Unlike posts "
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{Instagram_Api}}/api/likes/action"
+  body:
+    type: json
+    data: |+
+      {
+        "userId": 3,
+        "postId": 5,
+        "ActionType":"unlike"
+      }
+
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
